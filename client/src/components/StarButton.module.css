@@ -1,0 +1,31 @@
+/* StarButton */
+
+.btn {
+  background: none;
+  border: none;
+  color: var(--ink-muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+  line-height: 1;
+}
+
+.btn:hover {
+  color: #f5a623;
+  transform: scale(1.15);
+}
+
+.btn.starred {
+  color: #f5a623;
+}
+
+.btn.starred:hover {
+  color: #d4891e;
+  transform: scale(1.15);
+}
+
+.btn:active { transform: scale(0.9); }
